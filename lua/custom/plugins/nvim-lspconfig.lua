@@ -291,7 +291,7 @@ return {
       -- dartls = {},
       gopls = {},
       -- tflint = {},
-      helm_ls = {},
+      -- helm_ls = {}, -- overlaps with navic lsp
       -- jsonnet_ls = {},
       html = {},
       lemminx = {},
